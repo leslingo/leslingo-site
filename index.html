@@ -5,7 +5,7 @@
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="Leslingo is a language-learning app that helps young children learn French in a fun, interactive way." />
+    <meta name="description" content="Leslingo is a language-learning app that helps young children learn French through songs, a picture alphabet, reading practice, stars and original friends." />
     <title>Leslingo | Home</title>
     <link rel="icon" href="theme/img/favicon.ico" type="image/x-icon">
 
@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="theme/vendors/magnify_popup/magnific-popup.css" />
 
     <link rel="stylesheet" href="theme/css/style.css" />
+    <link rel="stylesheet" href="teaser.css" />
     <style>
         /* CSS to be added to your existing stylesheet or style tag */
         .infant-care-button,
@@ -70,10 +71,14 @@
         .lg-phone { max-width:280px; margin:0 auto 30px; border:10px solid #1f2340; border-radius:38px; background:#1f2340; box-shadow:0 14px 32px rgba(31,35,64,.28); overflow:hidden; }
         .lg-phone img { display:block; width:100%; height:auto; border-radius:28px; }
         .lg-phone-cap { text-align:center; margin-top:-8px; margin-bottom:30px; font-size:15px; color:#32355d; }
-        .tz-note { max-width:760px; margin:10px auto 30px; text-align:center; color:#5a5d7a; font-size:15px; }
         .lg-section-cream { background-color: #fff8ee; padding: 80px 0 70px; }
         .lg-section-white { background-color: #fff; padding: 80px 0 70px; }
         .lg-lead { max-width: 760px; margin: 0 auto 46px; text-align: center; font-size: 17px; color: #32355d; line-height: 1.7; }
+        .lg-friend { background: #fff; border-radius: 24px; padding: 22px 14px 18px; text-align: center; box-shadow: 0 10px 24px rgba(50,53,93,.10); height: 100%; margin-bottom: 24px; }
+        .lg-friend img { display: block; width: 100%; max-width: 180px; height: auto; margin: 0 auto 12px; border-radius: 20px; }
+        .lg-friend h3 { color: #32355d; font-size: 22px; margin: 0 0 4px; }
+        .lg-friend-role { color: #5a5d7a; font-size: 15px; margin: 0 0 8px; line-height: 1.4; }
+        .lg-friend-stars { color: #2d7a4f; font-weight: 700; font-size: 15px; margin: 0; }
         .lg-abc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
         @media (min-width: 576px) { .lg-abc-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
         @media (min-width: 992px) { .lg-abc-grid { grid-template-columns: repeat(6, 1fr); gap: 16px; } }
@@ -85,8 +90,9 @@
         @media (max-width: 575px) {
             .lg-abc-tile figcaption { font-size: 12px; }
             .lg-abc-tile figcaption b { font-size: 14px; }
-            
+            .lg-friend h3 { font-size: 18px; }
         }
+            .title.wow, .wow { visibility: visible !important; }
     </style>
 </head>
 
@@ -161,7 +167,7 @@
         </div>
     </section>
     <section class="lg-hero">
-        <img src="img/hero-1280.jpg" srcset="img/hero-1280.jpg 1280w, img/hero-2048.jpg 2048w" sizes="100vw" width="2048" height="1152" fetchpriority="high" alt="Three happy children sitting in a sunny flower meadow, reading a picture book and a tablet together, with the Eiffel Tower in the distance">
+        <img src="img/hero-900.jpg" width="900" height="506" fetchpriority="high" alt="Three happy children sitting in a sunny flower meadow, reading a picture book and a tablet together, with the Eiffel Tower in the distance">
     </section>
 
     <section class="services_part" style="padding: 80px 0 40px;">
@@ -192,14 +198,14 @@
             <div class="row justify-content-between">
                 <div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".2s">
                     <div class="single_fetures_part">
-                        <div class="lg-card-art"><img src="img/card-activities-600.jpg" srcset="img/card-activities-600.jpg 600w, img/card-activities-1200.jpg 1200w" sizes="190px" width="600" height="600" loading="lazy" alt="Two smiling children playing with colorful building blocks and crayons surrounded by stars"></div>
+                        <div class="lg-card-art"><img src="img/card-activities-600.jpg" sizes="190px" width="480" height="480" loading="lazy" alt="Two smiling children playing with colorful building blocks and crayons surrounded by stars"></div>
                         <h4> <a> French Activities</a></h4>
                         <p>Learning that happens naturally while children play. </p>
                     </div>
                 </div>
                 <div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".5s">
                     <div class="single_fetures_part lightblue_bg">
-                        <div class="lg-card-art"><img src="img/card-games-600.jpg" srcset="img/card-games-600.jpg 600w, img/card-games-1200.jpg 1200w" sizes="190px" width="600" height="600" loading="lazy" alt="A smiling purple game controller with a colorful puzzle, a gold star and floating letter tiles"></div>
+                        <div class="lg-card-art"><img src="img/card-games-600.jpg" sizes="190px" width="480" height="480" loading="lazy" alt="A smiling purple game controller with a colorful puzzle, a gold star and floating letter tiles"></div>
                         <h4><a>French games</a>
                         </h4>
                         <p>
@@ -208,7 +214,7 @@
                 </div>
                 <div class="col-lg-4 col-sm-6 wow fadeInUp" data-wow-delay=".8s">
                     <div class="single_fetures_part pink_bg">
-                        <div class="lg-card-art"><img src="img/card-books-600.jpg" srcset="img/card-books-600.jpg 600w, img/card-books-1200.jpg 1200w" sizes="190px" width="600" height="600" loading="lazy" alt="A tall stack of colorful books with a smiling sun reading on top and a friendly bookworm"></div>
+                        <div class="lg-card-art"><img src="img/card-books-600.jpg" sizes="190px" width="480" height="480" loading="lazy" alt="A tall stack of colorful books with a smiling sun reading on top and a friendly bookworm"></div>
                         <h4> <a>French reading</a> </h4>
                         <p>A reading section that progresses step by step, with stories for children to enjoy. </p>
                     </div>
@@ -231,7 +237,7 @@
             <div class="row">
                 <div class="col-12 col-lg-8 offset-lg-2 my-4 text-center" style="font-size: 17px;">
                     <h1>Built for Early Learners</h1>
-                    Leslingo begins with the French alphabet and letter sounds, the building blocks of reading and speaking. From there, children can explore songs, the days, months, seasons and numbers, practice sight words, and move through a reading section that progresses step by step.
+                    Leslingo begins with the French alphabet and letter sounds, the building blocks of reading and speaking. Children can explore the picture alphabet, Alphabet illustré, from A comme avion to Z comme zèbre, then move on to songs, the days, months, seasons and numbers, sight words, and a reading section that progresses step by step.
                 </div>
             </div>
 
@@ -239,7 +245,7 @@
 
                 <div class="col-12 col-lg-8 offset-lg-2 my-4 text-center" style="font-size: 17px;">
                     <h1>Stay Motivated</h1>
-                    Children collect stars as they learn, which keeps practice fun and encouraging.
+                    Children earn stars for every finished round. About every third round, a surprise gift box may appear with one to three bonus stars. Stars can be spent in La boutique to unlock original friends.
                 </div>
             </div>
             <div class="row" style="margin-top: 40px;">
@@ -252,13 +258,94 @@
         
             <div class="row lg-phones justify-content-center">
                 <div class="col-12 col-md-4 text-center">
-                    <div class="lg-phone"><img src="img/app-home.jpg" width="780" height="1420" loading="lazy" alt="The Leslingo app home screen with four colorful buttons: Les petits, Les grands, J'apprends à lire and Les chansons"></div>
+                    <div class="lg-phone"><img src="img/app-home.jpg" width="780" height="1860" loading="lazy" alt="The Leslingo app home screen, with buttons for Les petits, Les grands, J'apprends à lire, Alphabet illustré, Les chansons, and La boutique, where Pépin the panda appears as the chosen friend"></div>
+                    <p class="lg-phone-cap">The home screen</p>
                 </div>
+                <div class="col-12 col-md-4 text-center">
+                    <div class="lg-phone"><img src="img/app-shop.jpg" width="780" height="1688" loading="lazy" alt="La boutique in the Leslingo app, showing star balance, Pépin as the chosen friend, and other friends such as Bulle, Câlin and Nuage with their star prices"></div>
+                    <p class="lg-phone-cap">La boutique</p>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <div class="lg-phone"><img src="img/app-abc-letter.jpg" width="780" height="1688" loading="lazy" alt="A letter page in Alphabet illustré, showing a red toy airplane with the phrase A comme avion and A is for airplane"></div>
+                    <p class="lg-phone-cap">Alphabet illustré</p>
+                </div>
+            </div>
+            <div class="row lg-phones justify-content-center">
                 <div class="col-12 col-md-4 text-center">
                     <div class="lg-phone"><img src="img/app-topics.jpg" width="780" height="1420" loading="lazy" alt="The Leslingo app topics screen for big kids with picture cards such as school, my body, feelings and counting by tens"></div>
                 </div>
                 <div class="col-12 col-md-4 text-center">
                     <div class="lg-phone"><img src="img/app-lesson.jpg" width="780" height="1420" loading="lazy" alt="A Leslingo lesson card showing a smiling girl waving with the French word Bonjour and its English meaning, Hello"></div>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <div class="lg-phone"><img src="img/app-abc.jpg" width="780" height="1688" loading="lazy" alt="The Alphabet illustré picture grid in the Leslingo app, with letters A through L and a button for the letter game"></div>
+                    <p class="lg-phone-cap">The picture alphabet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+    <section class="lg-section-cream" id="boutique">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="section_tittle_style_02">
+                        <h2 class="title wow fadeInDown" data-wow-delay=".3s"><span class="title_overlay_effect">Stars and La boutique</span></h2>
+                    </div>
+                    <p class="lg-lead">Children earn stars for every finished round. About every third round, a surprise gift box appears with one to three bonus stars and a little confetti. In La boutique, those stars can be spent to unlock six original friends. The app asks before any stars are spent, and the friend a child chooses is shown on the home screen.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/pepin.jpg" width="512" height="512" loading="lazy" alt="Pépin, a smiling panda wearing a blue beret and holding a baguette">
+                        <h3>Pépin</h3>
+                        <p class="lg-friend-role">The panda with a beret</p>
+                        <p class="lg-friend-stars">5 stars</p>
+                    </article>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/bulle.jpg" width="512" height="512" loading="lazy" alt="Bulle, a smiling green frog wearing a white chef’s hat">
+                        <h3>Bulle</h3>
+                        <p class="lg-friend-role">The chef frog</p>
+                        <p class="lg-friend-stars">10 stars</p>
+                    </article>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/calin.jpg" width="512" height="512" loading="lazy" alt="Câlin, a brown bear cub wearing a red knitted scarf">
+                        <h3>Câlin</h3>
+                        <p class="lg-friend-role">The bear cub with a scarf</p>
+                        <p class="lg-friend-stars">15 stars</p>
+                    </article>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/nuage.jpg" width="512" height="512" loading="lazy" alt="Nuage, a fluffy white lamb with yellow glasses, holding a blue book">
+                        <h3>Nuage</h3>
+                        <p class="lg-friend-role">The lamb who loves books</p>
+                        <p class="lg-friend-stars">20 stars</p>
+                    </article>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/mimine.jpg" width="512" height="512" loading="lazy" alt="Mimine, an orange tabby kitten wearing a blue superhero cape">
+                        <h3>Mimine</h3>
+                        <p class="lg-friend-role">The super kitten</p>
+                        <p class="lg-friend-stars">30 stars</p>
+                    </article>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <article class="lg-friend">
+                        <img src="img/friends/dragotin.jpg" width="512" height="512" loading="lazy" alt="Dragotin, a small teal dragon wearing a gold crown">
+                        <h3>Dragotin</h3>
+                        <p class="lg-friend-role">The little crowned dragon</p>
+                        <p class="lg-friend-stars">40 stars</p>
+                    </article>
                 </div>
             </div>
         </div>
@@ -268,7 +355,9 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-8">
-                    <h1 class="text-center" style="margin-bottom:18px;">Alphabet illustré</h1>
+                    <div class="section_tittle_style_02">
+                        <h2 class="title wow fadeInDown" data-wow-delay=".3s"><span class="title_overlay_effect">Alphabet illustré</span></h2>
+                    </div>
                     <p class="lg-lead">Alphabet illustré is a picture alphabet inside the Leslingo app, from A comme avion to Z comme zèbre. Here is a small peek at the first letters. Children tap a letter to hear its name, or tap the picture to hear the phrase. A short five-round game invites them to listen and find the matching letter.</p>
                 </div>
             </div>
@@ -313,8 +402,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center" style="color: #fff;">
-                    <p style="margin: 0 0 8px; color: #fff;">&copy; 2026 Leslingo. All rights reserved.</p>
-                    <p style="margin: 0;"><a href="mailto:info@leslingo.com" style="color: #fff;">info@leslingo.com</a></p>
+                    <p style="margin: 0 0 8px; color: #fff;">&copy; 2026 Leslingo, all rights reserved.</p>
+                    <p style="margin: 0;"><a href="mailto:info@leslingo.com" style="color: #fff;">info@leslingo.com</a></p><p class="tz-copyline">Artwork, characters and songs on this site are shown as small samples and may not be copied or reused without permission.</p>
                 </div>
             </div>
         </div>
